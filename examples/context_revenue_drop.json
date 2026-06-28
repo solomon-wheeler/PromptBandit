@@ -1,0 +1,28 @@
+{
+  "context": {
+    "task_type": "metric_drop_explanation",
+    "metric": "revenue",
+    "audience_hint": "executive",
+    "has_anomaly": true
+  },
+  "actions": [
+    {
+      "audience": "executive",
+      "insight_style": "summary_first",
+      "depth": "concise",
+      "focus": "drivers",
+      "uncertainty": "state_key_caveats",
+      "evidence": "tool_grounded",
+      "next_step": "suggest_business_action"
+    },
+    {
+      "audience": "executive",
+      "insight_style": "evidence_first",
+      "depth": "detailed",
+      "focus": "trend",
+      "uncertainty": "show_confidence",
+      "evidence": "data_table_grounded",
+      "next_step": "none"
+    }
+  ]
+}

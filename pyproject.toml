@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promptbandit"
+version = "0.1.0"
+description = "PromptBandit learns which prompt components users prefer from feedback."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "typer",
+]
+authors = [{ name = "PromptBandit" }]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+promptbandit = "promptbandit.cli:app"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
